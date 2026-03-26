@@ -1,16 +1,34 @@
-## Hi there 👋
+# Olá, eu sou o Gustavo Tuma! 👋
 
-<!--
-**tuma-gestao/tuma-gestao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💼 Gestor Financeiro | 💻 Especialista em Automação & Dev (Python/Kotlin)
 
-Here are some ideas to get you started:
+Profissional formado em **Gestão Financeira**, unindo a visão estratégica de negócios à agilidade do desenvolvimento de software. Especialista em otimizar rotinas administrativas e transformar dados em decisões através de tecnologia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Como posso ajudar o seu negócio:
+
+- **Finanças & ADM:** Gestão de fluxo de caixa, BPO financeiro, conciliação bancária e organização de processos.
+- **Automação com Python:** Scripts para tratamento de dados, automação de planilhas e relatórios inteligentes.
+- **Desenvolvimento Mobile:** Lógica de aplicações e interfaces utilizando **Kotlin**.
+- **Web & Estrutura:** Desenvolvimento frontend (HTML/CSS) e modelagem de sistemas (UML/POO).
+
+---
+
+## 🛠️ Stack Tecnológica:
+
+<p align="left">
+  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
+  <img src="https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+</p>
+
+---
+
+## 📈 Foco em Resultados:
+Procuro projetos que exijam organização, precisão financeira e automação para ganho de escala.
+
+- 📫 Contato: **tuma.gestao@gmail.com**
+- 📍 Atuação Remota | Workana & UpWork
+---
